@@ -1,0 +1,88 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 750px;
+    background: linear-gradient(45deg,rgb(69, 69, 216), rgb(65, 231, 65));
+    
+}
+div{
+    height: 400px;
+    width: 330px;
+    background-color: rgb(51, 51, 174);
+    border-radius: 10px;
+    box-shadow: 10px 15px 20px;
+ 
+}
+img{
+    height: 82px;
+    float: left;
+    padding-left: 57px;
+    margin-top: 27px;
+}
+.mmu{
+    text-align: left;
+    color: white;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 55px;
+    padding-left: 150px;
+    margin-bottom: 0%;
+}
+
+#pwd{
+    color: yellow;
+    font-family: sans-serif;
+    font-size: 13px;
+    text-align: center;
+}
+#acct{
+    color: yellow;
+    font-family: sans-serif;
+    font-size: 13px;
+    text-align: center;
+}
+#text{
+    height: 30px;
+    width: 17em;
+    border-radius: 5px;
+    border: none;
+    display: block;
+    margin: 10px auto;
+    padding-inline-start: 17px;
+    color: grey;
+}
+#password{
+    height: 30px;
+    width: 17em;
+    border-radius: 5px;
+    border: none;
+    display: block;
+    margin: 10px auto;
+    padding-inline-start: 17px;
+    color: grey;
+}
+button{
+    background-color: yellow;
+    border-radius: 5px;
+    border: none;
+    height: 31px;
+    width: 18.3em;
+    display: block;
+    margin: 10px auto;
+    text-decoration: none;
+    cursor: pointer;
+}
+#lng{
+    color: yellow;
+    font-family: sans-serif;
+    text-align: left;
+    font-size: 20px;
+    padding-left: 152px;  
+    margin-top: 0; 
+    font-weight: bold;
+    line-height: 1%;
+}
+a{
+    text-decoration: none;
+}
